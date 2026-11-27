@@ -124,3 +124,7 @@ flika.egg-info
 
 /flika/docs/_build/*
 .vscode/settings.json
+
+# Web showcase (web/, scripts/build_static.py)
+site/
+.venv-web/
